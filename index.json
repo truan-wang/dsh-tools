@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Tools MCP",
+    "zh": "工具集 MCP"
+  },
+  "description": {
+    "en": "DeepSeek Harness plugin index for the tools MCP server.",
+    "zh": "工具集 MCP 服务的 DeepSeek Harness 插件索引。"
+  },
+  "plugins": [
+    {
+      "name": "@truan-wang/dsh-tools",
+      "title": {
+        "en": "Tools",
+        "zh": "工具集"
+      },
+      "description": {
+        "en": "Connect the tools MCP server over Streamable HTTP, with OAuth handled by mcp-remote.",
+        "zh": "通过 Streamable HTTP 接入工具集 MCP 服务，OAuth 由 mcp-remote 完成。"
+      },
+      "icon": "https://tools.k6-12.com/icon-512.png",
+      "author": "Truan Wang",
+      "homepage": "https://github.com/truan-wang/dsh-tools#readme",
+      "repository": {
+        "url": "https://github.com/truan-wang/dsh-tools"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796521687,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/truan-wang/dsh-tools",
+            "commit": "b4b790c6dc03ae1278cbd19bbf20b3fee3a43486"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
