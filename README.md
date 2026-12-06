@@ -7,8 +7,16 @@
 
 ## 安装
 
+推荐通过 DSH 插件索引安装。把下面的索引地址添加为索引源：
+
+```text
+https://truan-wang.github.io/dsh-tools/index.json
+```
+
+也可以直接从 Git 安装（建议锁定 commit）：
+
 ```bash
-dsh plugin --profile web add @truan-wang/dsh-tools
+dsh plugin --profile web add github:truan-wang/dsh-tools
 ```
 
 重启 DSH。首次连接会打开浏览器完成工具集的 OAuth 授权；授权完成后，
