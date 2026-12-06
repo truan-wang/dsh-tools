@@ -1,0 +1,14 @@
+- insert:
+    - id: tools-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: tools
+        transport: stdio
+        command: npx
+        args:
+          - '-y'
+          - 'mcp-remote@0.17.4'
+          - 'https://tools.k6-12.com/mcp'
+          - '--transport'
+          - 'http-only'
+        toolLoading: on-demand
